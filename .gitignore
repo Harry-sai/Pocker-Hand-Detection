@@ -1,0 +1,27 @@
+# Python cache/bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# ML artifacts
+*.pt
+*.onnx
+*.engine
+runs/
+
+# Local dataset/archive artifacts
+playingCards.zip
+data/train/
+data/valid/
+data/test/
