@@ -22,8 +22,8 @@ Project-pocker/
 ├── PockerHand_detector.py              # Main real-time detection + UI overlay
 ├── PockerHand_function.py              # Poker-hand ranking logic
 ├── Training_yolov8ipynb.ipynb          # Colab notebook for YOLOv8 training
-├── playingCards.pt                     # Trained YOLOv8 weights used for inference
-├── playingCards.zip                    # Dataset/archive artifact
+├── playingCards.pt                     # Trained YOLOv8 weights used for inference (Not commited)
+├── playingCards.zip                    # Dataset/archive artifact (Not commited)
 ├── Hand-Rankings-Cheat-Sheet-55.png    # Poker hand reference image
 ├── .gitignore                          # Ignore large/generated artifacts
 └── data/
